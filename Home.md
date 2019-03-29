@@ -7,7 +7,7 @@ source $CATKIN_WS/devel/setup.bash
 * `sudo apt-get install synaptic`
 * `sudo apt-get install gparted`
 * `sudo apt-get install gedit`
-## Parameter Organisation
+## Step 1
 
 If your node has only one or two parameters, you can set them in a launch file with the `<param>` tag:
 
