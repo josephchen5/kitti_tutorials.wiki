@@ -10,3 +10,4 @@ command:
     chmod +x kitti.py 
     export CATKIN_WS=~/catkin_ws_qt
     source $CATKIN_WS/devel/setup.bash
+    rosrun kitti_tutorials kitti.py 
