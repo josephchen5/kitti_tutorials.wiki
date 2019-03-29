@@ -6,5 +6,7 @@ http://www.cvlibs.net/datasets/kitti/raw_data.php
 
 command:
 
+    roscd kitti_tutorials/scripts/
+    chmod +x kitti.py 
     export CATKIN_WS=~/catkin_ws_qt
     source $CATKIN_WS/devel/setup.bash
