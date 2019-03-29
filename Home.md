@@ -11,7 +11,8 @@ source $CATKIN_WS/devel/setup.bash
 
 If your node has only one or two parameters, you can set them in a launch file with the `<param>` tag:
 
-	<launch>
+	export CATKIN_WS=~/catkin_ws_qt
+<launch>
 		<node pkg="my_package" type="my_node" name="my_name" output="screen">
 			<param name="my_parameter" value="10" />
 		</node>
